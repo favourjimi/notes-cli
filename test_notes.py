@@ -8,4 +8,4 @@ class NoteTests(unittest.TestCase):
 
   def test_empty_note_rejected(self):
     with self.assertRaises(ValueError):
-      add_notes([], '  ')
+      add_note([], '  ')
