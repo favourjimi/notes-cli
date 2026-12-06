@@ -5,4 +5,4 @@ def add_note(notes, text):
   return notes + [text]
 
 def count_notes(notes):
-  return len(notes)
+  return len(notes or [])
